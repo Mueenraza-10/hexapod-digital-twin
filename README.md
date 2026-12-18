@@ -61,7 +61,16 @@ The operator enters a target pose or a timed trajectory in the interface. Invers
 
 ## My Contributions
 
-Modified an existing platform, built between 2014 and 2018, with new electronics, firmware and a Unity digital twin.
+The platform structure was built between 2014 and 2018. The following work on this project is mine:
+
+- Migrated the firmware from the ESP32 to the ESP32-S3
+- Wrote the leg-length mathematics and the firmware safety logic
+- Built the Unity digital twin
+- Integrated the inertial measurement units and implemented balance mode
+- Measured actuator speed and motion timing on the hardware and fed the results into the twin
+- Built the control and telemetry dashboard
+- Produced the CAD model
+- Wrote the project report and presentation
 
 ---
 
