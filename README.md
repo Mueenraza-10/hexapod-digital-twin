@@ -6,6 +6,14 @@ Final-year project, Department of Mechatronics Engineering, Air University, Isla
 
 ---
 
+<p align="center">
+  <img src="docs/images/platform-and-dashboard.jpg" alt="The Stewart platform and the digital twin interface operating together" width="400">
+</p>
+
+<p align="center"><em>The physical platform and the digital twin interface operating together</em></p>
+
+---
+
 ## Problem Statement and Objectives
 
 The laboratory holds a Stewart platform built between 2014 and 2018. The platform could move, but there was no way to see or test a motion before running it, so mistakes only became visible on the real machine, with the hardware already in motion.
