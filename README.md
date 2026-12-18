@@ -50,6 +50,17 @@ The operator enters a target pose or a timed trajectory in the interface. Invers
 
 ---
 
+## Demonstration
+
+| Recording | What it shows |
+| --- | --- |
+| [Trajectory run](docs/videos/trajectory-run-demo.mp4) | A seven-point timed trajectory running on the platform, with the digital twin and live actuator feedback alongside it |
+| [Actuator stroke calibration](docs/videos/actuator-stroke-calibration.mp4) | Direct actuator stroke calibration stepped across the full travel range |
+
+Select a recording to play it in the browser.
+
+---
+
 ## Results
 
 - The twin and the physical platform remain synchronised while a motion runs.
