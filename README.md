@@ -113,7 +113,9 @@ The platform structure was built between 2014 and 2018. The following work on th
 
 ## Repository Scope
 
-This repository is a technical showcase. It contains documentation, architecture, media and results. Firmware, Unity project files, CAD source files and control code are not published. For access, please contact me.
+This repository is a technical showcase. It contains documentation, architecture, media and results. Firmware, Unity project files, CAD source files and control code are not published.
+
+If you would like access to any of this material, or permission to use it, write to me at razamueen10@gmail.com and each request will be considered individually.
 
 ---
 
