@@ -9,31 +9,23 @@ A six-degree-of-freedom Stewart platform is reproduced as a Unity digital twin a
 | Element | Detail |
 | --- | --- |
 | Mechanism | Six-degree-of-freedom Stewart platform (hexapod) |
-| Actuators | Six Actuonix P16-P linear actuators, 200 mm stroke, 22:1 gearing, 12 V, with position feedback |
-| Drive electronics | One LAC control board per actuator, commanded by an ESP32-S3 |
+| Actuators | Six linear actuators with position feedback |
+| Drive electronics | One actuator control board per leg, commanded by an ESP32-S3 |
 | Sensing | Inertial measurement units on the base and on the moving platform |
 | Twin | Unity 3D model with a browser-based control and telemetry dashboard |
 
 ## Capabilities
 
-- Inverse kinematics with validation of the required leg lengths before motion is committed
+- Inverse kinematics, with the required leg lengths validated before a motion is committed
 - Live telemetry: platform pose, individual leg lengths and actuator position feedback
 - Balance mode, in which the base follows the measured tilt while the top platform is held level
-- Accuracy scoring of a rehearsed motion against the recorded hardware response
-- Trajectory entry with a warning when a commanded segment is faster than the hardware can achieve
+- Accuracy comparison between a rehearsed motion and the recorded hardware response
 - CSV logging of runs for later analysis
 
-## Workspace and Limits
+## In Development
 
-| Quantity | Value |
-| --- | --- |
-| Leg length, fully retracted | 329 mm |
-| Leg length, neutral | 429 mm |
-| Leg length, fully extended | 529 mm |
-| Actuator speed, no load | 46 mm/s |
-| Measured full-stroke time | approximately 6.0 s extending, 5.4 s retracting |
-
-Platform poses are bounded by the leg stroke alone, so the reachable workspace of the twin matches that of the physical platform.
+- Trajectory entry with a warning when a commanded segment is faster than the hardware can achieve
+- Control algorithm development and tuning
 
 ## Repository Status
 
